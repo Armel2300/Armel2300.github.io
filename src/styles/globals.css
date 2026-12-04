@@ -1,23 +1,164 @@
 @import 'tailwindcss';
+@import './tokens.css';
 
-:root,
-[data-theme='dark'] {
-  background-color: #060b18;
-  color: #e8ecf4;
+/* Le thème est piloté par `data-theme` sur <html> (voir le script anti-FOUC). */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/*
+ * Branchement des tokens dans Tailwind (v4, CSS-first).
+ * `inline` est requis car les valeurs référencent des variables runtime :
+ * les bascules de thème restent instantanées sans reconstruire le CSS.
+ */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-border: var(--accent-border);
+  --color-on-accent: var(--on-accent);
+
+  --font-sans: var(--font-family-sans);
+  --font-display: var(--font-family-display);
+  --font-mono: var(--font-family-mono);
+
+  --text-xs: var(--type-xs);
+  --text-sm: var(--type-sm);
+  --text-base: var(--type-base);
+  --text-lg: var(--type-lg);
+  --text-xl: var(--type-xl);
+  --text-2xl: var(--type-2xl);
+  --text-3xl: var(--type-3xl);
+  --text-4xl: var(--type-4xl);
+  --text-5xl: var(--type-5xl);
+
+  --text-xs--line-height: var(--line-normal);
+  --text-sm--line-height: var(--line-normal);
+  --text-base--line-height: var(--line-normal);
+  --text-lg--line-height: var(--line-snug);
+  --text-xl--line-height: var(--line-snug);
+  --text-2xl--line-height: var(--line-snug);
+  --text-3xl--line-height: var(--line-tight);
+  --text-4xl--line-height: var(--line-tight);
+  --text-5xl--line-height: var(--line-tight);
+
+  --radius-sm: var(--r-sm);
+  --radius-md: var(--r-md);
+  --radius-lg: var(--r-lg);
+
+  --shadow-soft: var(--elevation-1);
+  --shadow-elevated: var(--elevation-2);
+
+  --ease-brand: var(--ease-standard);
+
+  --spacing: 0.25rem;
+  --spacing-section: var(--space-section);
+  --spacing-gutter: var(--space-gutter);
 }
 
-[data-theme='light'] {
-  background-color: #f6f7fb;
-  color: #0b1224;
+@layer base {
+  html {
+    background-color: var(--bg);
+    color-scheme: dark light;
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100dvh;
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-family-sans);
+    font-size: var(--type-base);
+    line-height: var(--line-normal);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-family-display);
+    font-weight: 600;
+    line-height: var(--line-tight);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: inherit;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: var(--on-accent);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  ::placeholder {
+    color: var(--text-muted);
+    opacity: 1;
+  }
+
+  /* Scrollbar discrète et cohérente avec le thème. */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) transparent;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--border-strong);
+    background-clip: content-box;
+    border: 3px solid transparent;
+    border-radius: var(--r-full);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
 }
 
-body {
-  margin: 0;
-  min-height: 100vh;
-  font-family:
-    'Inter',
-    system-ui,
-    -apple-system,
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
+/* Transition standard du design system (timing et durée issus des tokens). */
+@utility transition-brand {
+  transition-property: color, background-color, border-color, box-shadow, opacity, transform;
+  transition-duration: var(--motion-base);
+  transition-timing-function: var(--ease-standard);
 }
