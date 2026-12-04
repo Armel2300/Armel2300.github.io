@@ -4,6 +4,7 @@ export { Card, type CardProps } from './Card';
 export { Container, type ContainerProps, type ContainerSize } from './Container';
 export { ExternalLink, type ExternalLinkProps } from './ExternalLink';
 export { Icon, type IconProps, type IconSize } from './Icon';
+export { LanguageSwitcher, type LanguageSwitcherProps } from './LanguageSwitcher';
 export {
   SectionHeading,
   type SectionHeadingAlign,
@@ -11,3 +12,4 @@ export {
   type SectionHeadingTag,
 } from './SectionHeading';
 export { Tag, type TagProps } from './Tag';
+export { ThemeToggle, type ThemeToggleProps } from './ThemeToggle';

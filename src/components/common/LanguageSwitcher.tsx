@@ -1,0 +1,49 @@
+import { useTranslation } from 'react-i18next';
+import { useLanguage } from '@/hooks/useLanguage';
+import { cn } from '@/lib/cn';
+
+const LANGUAGES = ['fr', 'en'] as const;
+
+export interface LanguageSwitcherProps {
+  className?: string;
+}
+
+export function LanguageSwitcher({ className }: LanguageSwitcherProps) {
+  const { language, setLanguage } = useLanguage();
+  const { t } = useTranslation();
+
+  return (
+    <div
+      role="group"
+      aria-label={t('language.label')}
+      className={cn(
+        'inline-flex items-center gap-1 rounded-sm border border-border bg-surface p-1',
+        className,
+      )}
+    >
+      {LANGUAGES.map((code) => {
+        const isActive = language === code;
+
+        return (
+          <button
+            key={code}
+            type="button"
+            aria-pressed={isActive}
+            aria-label={`${t(`language.${code}`)} (${code})`}
+            onClick={() => {
+              void setLanguage(code);
+            }}
+            className={cn(
+              'inline-flex h-8 min-w-9 items-center justify-center rounded-sm px-2.5 font-mono text-xs uppercase transition-brand',
+              isActive
+                ? 'bg-accent-soft text-accent'
+                : 'text-text-muted hover:bg-surface-elevated hover:text-text',
+            )}
+          >
+            {code}
+          </button>
+        );
+      })}
+    </div>
+  );
+}

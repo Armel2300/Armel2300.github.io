@@ -1,0 +1,92 @@
+{
+  "theme": {
+    "label": "Thème",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système"
+  },
+  "language": {
+    "label": "Langue",
+    "fr": "Français",
+    "en": "Anglais"
+  },
+  "design": {
+    "status": {
+      "mode": "Mode",
+      "theme": "Thème appliqué",
+      "language": "Langue"
+    },
+    "header": {
+      "eyebrow": "Design system",
+      "title": "Composants communs",
+      "description": "Aperçu temporaire du design system dans le thème et la langue actifs. Les deux thèmes complets restent disponibles plus bas."
+    },
+    "sections": {
+      "typography": {
+        "eyebrow": "Typographie",
+        "title": "Échelle fluide",
+        "description": "Titres en Space Grotesk, texte en Inter, étiquettes techniques en JetBrains Mono."
+      },
+      "colors": {
+        "eyebrow": "Couleurs",
+        "title": "Surfaces et accent unique",
+        "description": "Une seule couleur d'accent, des surfaces neutres, aucune teinte décorative secondaire."
+      },
+      "buttons": {
+        "eyebrow": "Actions",
+        "title": "Boutons",
+        "description": "Variantes primaire, secondaire et fantôme, trois tailles, états désactivé et chargement."
+      },
+      "labels": {
+        "eyebrow": "Étiquettes",
+        "title": "Badges et tags",
+        "description": "Badges pour les statuts, tags monospace pour les technologies."
+      },
+      "card": {
+        "eyebrow": "Composants",
+        "title": "Carte et lien externe",
+        "description": "Une carte sobre, sans effet de verre ni halo, et un lien externe sécurisé."
+      },
+      "icons": {
+        "eyebrow": "Iconographie",
+        "title": "Icônes",
+        "description": "Enveloppe commune autour de Lucide, tailles cohérentes et support accessible."
+      }
+    },
+    "typeSample": "Ingénierie logicielle",
+    "buttons": {
+      "primary": "Action primaire",
+      "secondary": "Secondaire",
+      "ghost": "Fantôme",
+      "disabled": "Désactivé",
+      "loading": "Chargement",
+      "small": "Petit",
+      "medium": "Moyen",
+      "large": "Grand"
+    },
+    "badges": {
+      "neutral": "Neutre",
+      "accent": "Accent"
+    },
+    "tags": {
+      "networks": "Réseaux"
+    },
+    "card": {
+      "title": "Titre de carte",
+      "available": "Disponible",
+      "body": "Contenu de démonstration. Les cartes réelles seront construites aux étapes suivantes avec les données du portfolio.",
+      "action": "Action",
+      "external": "Lien externe"
+    },
+    "icons": {
+      "arrow": "Flèche vers la droite"
+    },
+    "compare": {
+      "summary": "Comparer les deux thèmes (spécimens figés)",
+      "notice": "Ce bloc reste volontairement figé : il sert à comparer les palettes et ne suit pas le sélecteur.",
+      "fixedLabel": "Spécimen figé",
+      "dark": "Thème sombre",
+      "light": "Thème clair"
+    }
+  }
+}

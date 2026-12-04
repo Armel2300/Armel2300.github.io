@@ -8,8 +8,15 @@
     <script>
       (function () {
         try {
-          var stored = window.localStorage.getItem('portfolio-theme');
-          var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+          var mode = window.localStorage.getItem('portfolio-theme');
+          var valid = mode === 'light' || mode === 'dark' || mode === 'system';
+          var systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = 'dark';
+          if (valid && mode === 'light') {
+            theme = 'light';
+          } else if (valid && mode === 'system' && !systemDark) {
+            theme = 'light';
+          }
           document.documentElement.setAttribute('data-theme', theme);
           document.documentElement.style.colorScheme = theme;
         } catch (_e) {

@@ -1,0 +1,92 @@
+{
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "label": "Language",
+    "fr": "French",
+    "en": "English"
+  },
+  "design": {
+    "status": {
+      "mode": "Mode",
+      "theme": "Applied theme",
+      "language": "Language"
+    },
+    "header": {
+      "eyebrow": "Design system",
+      "title": "Shared components",
+      "description": "Temporary showcase of the design system in the active theme and language. Both full themes remain available below."
+    },
+    "sections": {
+      "typography": {
+        "eyebrow": "Typography",
+        "title": "Fluid scale",
+        "description": "Space Grotesk headings, Inter body text, JetBrains Mono technical labels."
+      },
+      "colors": {
+        "eyebrow": "Colors",
+        "title": "Surfaces and single accent",
+        "description": "One accent colour, neutral surfaces, no secondary decorative tint."
+      },
+      "buttons": {
+        "eyebrow": "Actions",
+        "title": "Buttons",
+        "description": "Primary, secondary and ghost variants, three sizes, disabled and loading states."
+      },
+      "labels": {
+        "eyebrow": "Labels",
+        "title": "Badges and tags",
+        "description": "Badges for statuses, monospace tags for technologies."
+      },
+      "card": {
+        "eyebrow": "Components",
+        "title": "Card and external link",
+        "description": "A sober card, with no glass effect or glow, and a secure external link."
+      },
+      "icons": {
+        "eyebrow": "Iconography",
+        "title": "Icons",
+        "description": "Shared wrapper around Lucide, consistent sizes and accessible support."
+      }
+    },
+    "typeSample": "Software engineering",
+    "buttons": {
+      "primary": "Primary action",
+      "secondary": "Secondary",
+      "ghost": "Ghost",
+      "disabled": "Disabled",
+      "loading": "Loading",
+      "small": "Small",
+      "medium": "Medium",
+      "large": "Large"
+    },
+    "badges": {
+      "neutral": "Neutral",
+      "accent": "Accent"
+    },
+    "tags": {
+      "networks": "Networking"
+    },
+    "card": {
+      "title": "Card title",
+      "available": "Available",
+      "body": "Demo content. Real cards will be built in later steps with the portfolio data.",
+      "action": "Action",
+      "external": "External link"
+    },
+    "icons": {
+      "arrow": "Arrow pointing right"
+    },
+    "compare": {
+      "summary": "Compare both themes (fixed specimens)",
+      "notice": "This block intentionally stays fixed: it compares the palettes and does not follow the selector.",
+      "fixedLabel": "Fixed specimen",
+      "dark": "Dark theme",
+      "light": "Light theme"
+    }
+  }
+}
