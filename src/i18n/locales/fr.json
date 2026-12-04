@@ -10,6 +10,25 @@
     "fr": "Français",
     "en": "Anglais"
   },
+  "hero": {
+    "title": "Étudiant en génie logiciel | Réseaux et systèmes | Passionné d’entrepreneuriat",
+    "intro": "Je suis ingénieur en logiciel et réseaux, avec une expérience professionnelle internationale et un vif intérêt pour la conception de solutions numériques fiables, sécurisées et intelligentes.",
+    "domainsLabel": "Domaines",
+    "domains": {
+      "software": "Logiciel",
+      "networks": "Réseaux",
+      "systems": "Systèmes"
+    },
+    "actions": {
+      "viewProjects": "Voir mes projets",
+      "downloadCv": "Télécharger mon CV",
+      "cvSoon": "CV bientôt disponible",
+      "contact": "Me contacter"
+    },
+    "portraitAlt": "Portrait d’Armel Bossoukpo",
+    "portraitPlaceholder": "[À COMPLÉTER : portrait]",
+    "portraitCaption": "Portrait"
+  },
   "navigation": {
     "home": "Accueil",
     "about": "À propos",

@@ -10,6 +10,25 @@
     "fr": "French",
     "en": "English"
   },
+  "hero": {
+    "title": "Software Engineering Student | Networks & Systems | Entrepreneurship Enthusiast",
+    "intro": "I am a Software Engineer and Networks with international professional experience and a strong interest in building reliable, secure and intelligent digital solutions.",
+    "domainsLabel": "Domains",
+    "domains": {
+      "software": "Software",
+      "networks": "Networks",
+      "systems": "Systems"
+    },
+    "actions": {
+      "viewProjects": "View my projects",
+      "downloadCv": "Download my CV",
+      "cvSoon": "CV coming soon",
+      "contact": "Contact me"
+    },
+    "portraitAlt": "Portrait of Armel Bossoukpo",
+    "portraitPlaceholder": "[TO FILL IN: portrait]",
+    "portraitCaption": "Portrait"
+  },
   "navigation": {
     "home": "Home",
     "about": "About",

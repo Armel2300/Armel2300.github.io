@@ -15,6 +15,7 @@ Ce fichier recense toutes les informations manquantes marquées `[À COMPLÉTER 
 ## 2. Médias et documents (`public/`)
 
 - `[À COMPLÉTER : nom-fichier-photo.jpg]` — Photo portrait réelle dans `public/images/` (activer `displayFlags.showPhoto = true` une fois ajoutée).
+- `[À COMPLÉTER : portrait]` — Cadre du portrait dans la section Hero : les initiales « AB » sont affichées en attendant la photo réelle.
 - `[À COMPLÉTER : cv-armel-bossoukpo-fr.pdf]` — CV PDF en français dans `public/documents/` (activer `displayFlags.showCvDownload = true` une fois ajouté).
 - `[À COMPLÉTER : cv-armel-bossoukpo-en.pdf]` — CV PDF en anglais dans `public/documents/`.
 - `[À COMPLÉTER : og-image.png]` — Image Open Graph (`1200x630`) dans `public/og/` référencée par `src/config/seo.ts`.
