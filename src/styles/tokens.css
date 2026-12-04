@@ -69,6 +69,9 @@
   --space-section: clamp(4rem, 2.5rem + 6vw, 7rem);
   --space-gutter: clamp(1.25rem, 4vw, 2rem);
 
+  /* --- Gabarit global --- */
+  --header-height: 4.25rem; /* 68 px, partagé par l'en-tête et le tiroir mobile */
+
   /* --- Rayons --- */
   --r-sm: 8px;
   --r-md: 12px;

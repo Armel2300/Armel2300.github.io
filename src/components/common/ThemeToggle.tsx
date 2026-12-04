@@ -17,11 +17,16 @@ const options: readonly ThemeOption[] = [
 
 export interface ThemeToggleProps {
   className?: string;
+  /** Affiche uniquement les icônes (en-tête desktop compact). */
+  compact?: boolean;
+  /** `lg` garantit des cibles tactiles de 44 px (tiroir mobile). */
+  size?: 'sm' | 'lg';
 }
 
-export function ThemeToggle({ className }: ThemeToggleProps) {
+export function ThemeToggle({ className, compact = false, size = 'sm' }: ThemeToggleProps) {
   const { mode, setMode } = useTheme();
   const { t } = useTranslation();
+  const isLarge = size === 'lg';
 
   return (
     <div
@@ -40,18 +45,22 @@ export function ThemeToggle({ className }: ThemeToggleProps) {
             key={optionMode}
             type="button"
             aria-pressed={isActive}
+            aria-label={t(labelKey)}
+            title={compact ? t(labelKey) : undefined}
             onClick={() => {
               setMode(optionMode);
             }}
             className={cn(
-              'inline-flex h-8 items-center gap-1.5 rounded-sm px-2.5 font-mono text-xs transition-brand',
+              'inline-flex items-center justify-center gap-1.5 rounded-sm font-mono text-xs transition-brand',
+              isLarge ? 'h-11 flex-1 px-3' : 'h-8 px-2.5',
+              compact && (isLarge ? 'w-11 flex-none px-0' : 'h-9 w-9 px-0'),
               isActive
                 ? 'bg-accent-soft text-accent'
                 : 'text-text-muted hover:bg-surface-elevated hover:text-text',
             )}
           >
             <OptionIcon className="h-4 w-4" aria-hidden="true" />
-            <span>{t(labelKey)}</span>
+            {compact ? null : <span>{t(labelKey)}</span>}
           </button>
         );
       })}

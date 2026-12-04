@@ -10,6 +10,55 @@
     "fr": "Français",
     "en": "Anglais"
   },
+  "navigation": {
+    "home": "Accueil",
+    "about": "À propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "experience": "Expérience",
+    "education": "Formation",
+    "certifications": "Certifications",
+    "research": "Recherche",
+    "contact": "Contact"
+  },
+  "a11y": {
+    "skipToContent": "Passer au contenu",
+    "mainNavigation": "Navigation principale",
+    "mobileNavigation": "Menu de navigation",
+    "footerNavigation": "Navigation de pied de page",
+    "notifications": "Notifications",
+    "dismissNotification": "Fermer la notification",
+    "backToTop": "Retour en haut de la page",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "homeLink": "Accueil — Armel Bossoukpo"
+  },
+  "footer": {
+    "copyEmail": "Copier l’e-mail",
+    "emailCopied": "Adresse e-mail copiée",
+    "emailCopyError": {
+      "title": "Copie impossible",
+      "description": "Sélectionnez l’adresse e-mail pour la copier manuellement."
+    },
+    "privacy": "Confidentialité",
+    "copyright": "© {{year}} {{name}}. Tous droits réservés."
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "description": "La page demandée n’existe pas ou a été déplacée.",
+    "backHome": "Retour à l’accueil"
+  },
+  "pages": {
+    "project": {
+      "eyebrow": "Projet",
+      "placeholder": "La fiche détaillée de ce projet sera ajoutée dans une prochaine étape.",
+      "back": "Retour à l’accueil"
+    },
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "placeholder": "[À COMPLÉTER : politique de confidentialité]"
+    }
+  },
   "design": {
     "status": {
       "mode": "Mode",

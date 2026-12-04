@@ -6,11 +6,14 @@ const LANGUAGES = ['fr', 'en'] as const;
 
 export interface LanguageSwitcherProps {
   className?: string;
+  /** `lg` garantit des cibles tactiles de 44 px (tiroir mobile). */
+  size?: 'sm' | 'lg';
 }
 
-export function LanguageSwitcher({ className }: LanguageSwitcherProps) {
+export function LanguageSwitcher({ className, size = 'sm' }: LanguageSwitcherProps) {
   const { language, setLanguage } = useLanguage();
   const { t } = useTranslation();
+  const isLarge = size === 'lg';
 
   return (
     <div
@@ -34,7 +37,8 @@ export function LanguageSwitcher({ className }: LanguageSwitcherProps) {
               void setLanguage(code);
             }}
             className={cn(
-              'inline-flex h-8 min-w-9 items-center justify-center rounded-sm px-2.5 font-mono text-xs uppercase transition-brand',
+              'inline-flex items-center justify-center rounded-sm font-mono text-xs uppercase transition-brand',
+              isLarge ? 'h-11 min-w-11 flex-1 px-3' : 'h-9 min-w-9 px-2.5',
               isActive
                 ? 'bg-accent-soft text-accent'
                 : 'text-text-muted hover:bg-surface-elevated hover:text-text',

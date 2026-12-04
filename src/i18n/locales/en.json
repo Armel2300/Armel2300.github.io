@@ -10,6 +10,55 @@
     "fr": "French",
     "en": "English"
   },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "education": "Education",
+    "certifications": "Certifications",
+    "research": "Research",
+    "contact": "Contact"
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Navigation menu",
+    "footerNavigation": "Footer navigation",
+    "notifications": "Notifications",
+    "dismissNotification": "Dismiss notification",
+    "backToTop": "Back to top",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "homeLink": "Home — Armel Bossoukpo"
+  },
+  "footer": {
+    "copyEmail": "Copy email",
+    "emailCopied": "Email address copied",
+    "emailCopyError": {
+      "title": "Copy failed",
+      "description": "Select the email address to copy it manually."
+    },
+    "privacy": "Privacy",
+    "copyright": "© {{year}} {{name}}. All rights reserved."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The requested page does not exist or has been moved.",
+    "backHome": "Back to home"
+  },
+  "pages": {
+    "project": {
+      "eyebrow": "Project",
+      "placeholder": "The detailed case study for this project will be added in a later step.",
+      "back": "Back to home"
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "placeholder": "[TO FILL IN: privacy policy]"
+    }
+  },
   "design": {
     "status": {
       "mode": "Mode",

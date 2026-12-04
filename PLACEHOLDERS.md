@@ -24,3 +24,7 @@ Ce fichier recense toutes les informations manquantes marquées `[À COMPLÉTER 
 - `[À COMPLÉTER : EmailJS Service ID]`
 - `[À COMPLÉTER : EmailJS Template ID]`
 - `[À COMPLÉTER : EmailJS Public Key]`
+
+## 4. Contenus de pages (étapes suivantes)
+
+- `[À COMPLÉTER : politique de confidentialité]` — Contenu juridique de la page `/privacy` (`src/pages/PrivacyPage.tsx`). En attendant, la page affiche un placeholder visible.
