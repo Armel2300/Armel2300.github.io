@@ -4,7 +4,7 @@ export interface LocalizedText {
 }
 
 export interface SocialLink {
-  id: 'github' | 'linkedin' | 'email';
+  id: 'github' | 'linkedin' | 'whatsapp' | 'email' | 'website';
   label: string;
   href: string;
   enabled: boolean;
@@ -22,9 +22,12 @@ export interface DisplayFlags {
   availabilityBadge: AvailabilityBadgeConfig;
 }
 
+export type PaletteName = 'lumiere' | 'nuit' | 'lagon' | 'crepuscule' | 'emeraude';
+
 export interface SiteConfig {
   fullName: string;
   shortName: string;
+  palette: PaletteName;
   role: LocalizedText;
   headline: LocalizedText;
   location: {
@@ -44,7 +47,8 @@ export interface SiteConfig {
   };
   contact: {
     email: string;
-    phone: string;
+    whatsappBenin: string;
+    whatsappRussia: string;
   };
   githubUsername: string;
   siteUrl: string;

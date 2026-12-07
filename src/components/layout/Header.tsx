@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useLocation } from 'react-router-dom';
@@ -91,10 +91,8 @@ export function Header() {
                     >
                       {t(item.labelKey)}
                       {isActive ? (
-                        <motion.span
-                          layoutId="nav-active-indicator"
-                          className="absolute inset-x-2 -bottom-[3px] h-0.5 rounded-full bg-accent"
-                          transition={{ type: 'spring', stiffness: 420, damping: 34 }}
+                        <span
+                          className="absolute inset-x-2 -bottom-[3px] h-0.5 rounded-full bg-accent transition-brand"
                           aria-hidden="true"
                         />
                       ) : null}
@@ -106,8 +104,8 @@ export function Header() {
           </nav>
 
           <div className="col-start-3 hidden items-center gap-2 justify-self-end xl:flex">
-            <ThemeToggle compact />
             <LanguageSwitcher />
+            <ThemeToggle compact />
           </div>
 
           <button
@@ -124,17 +122,17 @@ export function Header() {
             className="col-start-3 grid h-11 w-11 place-items-center justify-self-end rounded-sm border border-border bg-surface text-text transition-brand hover:border-border-strong xl:hidden"
           >
             <span className="relative block h-4 w-5" aria-hidden="true">
-              <motion.span
+              <m.span
                 className="absolute top-0.5 left-0 block h-0.5 w-5 rounded-full bg-current"
                 animate={menuOpen ? { rotate: 45, y: 6 } : { rotate: 0, y: 0 }}
                 transition={{ duration: 0.18 }}
               />
-              <motion.span
+              <m.span
                 className="absolute top-[6px] left-0 block h-0.5 w-5 rounded-full bg-current"
                 animate={menuOpen ? { opacity: 0 } : { opacity: 1 }}
                 transition={{ duration: 0.12 }}
               />
-              <motion.span
+              <m.span
                 className="absolute top-[10px] left-0 block h-0.5 w-5 rounded-full bg-current"
                 animate={menuOpen ? { rotate: -45, y: -6 } : { rotate: 0, y: 0 }}
                 transition={{ duration: 0.18 }}

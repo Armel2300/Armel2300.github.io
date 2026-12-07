@@ -1,4 +1,4 @@
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import { AnimatePresence, m, useReducedMotion } from 'framer-motion';
 import { Check, Info, TriangleExclamationPoint, X } from 'lucide-react';
 import { useCallback, useMemo, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -47,8 +47,7 @@ function ToastCard({
   const VariantIcon = variantIcons[variant];
 
   return (
-    <motion.div
-      layout
+    <m.div
       role={variant === 'error' ? 'alert' : 'status'}
       aria-atomic="true"
       initial={reduceMotion ? false : { opacity: 0, x: 24 }}
@@ -77,7 +76,7 @@ function ToastCard({
       >
         <X className="h-4 w-4" aria-hidden="true" />
       </button>
-    </motion.div>
+    </m.div>
   );
 }
 

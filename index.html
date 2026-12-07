@@ -1,27 +1,41 @@
 <!doctype html>
-<html lang="fr" data-theme="dark">
+<html lang="fr" data-theme="light" data-palette="lumiere">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="dark light" />
-    <title>Armel Bossoukpo — Génie logiciel et réseaux</title>
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f4f7ff" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icons/favicon-32x32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="/icons/favicon-16x16.png" type="image/png" sizes="16x16" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" sizes="180x180" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <!-- SEO:START -->
+    <title>Armel Bossoukpo — Étudiant en génie logiciel et réseaux</title>
+    <meta
+      name="description"
+      content="Portfolio de ARMEL BOSSOUKPO, étudiant en génie logiciel et réseaux à Cotonou (Bénin), avec expérience professionnelle en Russie."
+      data-seo-managed="true"
+    />
+    <!-- SEO:END -->
     <script>
       (function () {
         try {
           var mode = window.localStorage.getItem('portfolio-theme');
           var valid = mode === 'light' || mode === 'dark' || mode === 'system';
           var systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-          var theme = 'dark';
-          if (valid && mode === 'light') {
-            theme = 'light';
-          } else if (valid && mode === 'system' && !systemDark) {
-            theme = 'light';
+          var theme = 'light';
+          if (valid && mode === 'dark') {
+            theme = 'dark';
+          } else if (valid && mode === 'system' && systemDark) {
+            theme = 'dark';
           }
           document.documentElement.setAttribute('data-theme', theme);
           document.documentElement.style.colorScheme = theme;
         } catch (_e) {
-          document.documentElement.setAttribute('data-theme', 'dark');
-          document.documentElement.style.colorScheme = 'dark';
+          document.documentElement.setAttribute('data-theme', 'light');
+          document.documentElement.style.colorScheme = 'light';
         }
       })();
     </script>

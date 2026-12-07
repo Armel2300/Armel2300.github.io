@@ -11,13 +11,16 @@
     "en": "Anglais"
   },
   "hero": {
-    "title": "Étudiant en génie logiciel | Réseaux et systèmes | Passionné d’entrepreneuriat",
-    "intro": "Je suis ingénieur en logiciel et réseaux, avec une expérience professionnelle internationale et un vif intérêt pour la conception de solutions numériques fiables, sécurisées et intelligentes.",
+    "firstName": "ARMEL",
+    "lastName": "BOSSOUKPO",
+    "title": "Développeur full stack · Génie logiciel & réseaux · Fondateur de LN CURA",
+    "intro": "Développeur logiciel et réseaux, avec une expérience professionnelle internationale et un vif intérêt pour la conception de solutions numériques fiables, sécurisées et intelligentes.",
     "domainsLabel": "Domaines",
     "domains": {
-      "software": "Logiciel",
-      "networks": "Réseaux",
-      "systems": "Systèmes"
+      "javascript": "JavaScript",
+      "web": "Développement web",
+      "sql": "SQL",
+      "uiux": "UI/UX Design"
     },
     "actions": {
       "viewProjects": "Voir mes projets",
@@ -25,18 +28,130 @@
       "cvSoon": "CV bientôt disponible",
       "contact": "Me contacter"
     },
-    "portraitAlt": "Portrait d’Armel Bossoukpo",
-    "portraitPlaceholder": "[À COMPLÉTER : portrait]",
-    "portraitCaption": "Portrait"
+    "socialsLabel": "Liens directs",
+    "floatingTags": {
+      "web": {
+        "title": "React · Node.js · Symfony",
+        "subtitle": "Applications web"
+      },
+      "automation": {
+        "title": "n8n · Python",
+        "subtitle": "Automatisation"
+      },
+      "mobile": {
+        "title": "Flutter",
+        "subtitle": "Mobile"
+      }
+    },
+    "portraitAlt": "Portrait d’Armel Bossoukpo, développeur full stack et ingénieur logiciel et réseaux",
+    "portraitPlaceholder": "AB",
+    "portraitCaption": "Abomey-Calavi, Bénin"
+  },
+  "cv": {
+    "heading": "Curriculum vitæ",
+    "groupLabel": "Télécharger le CV",
+    "downloadFr": "CV (FR)",
+    "downloadEn": "CV (EN)",
+    "downloadAriaFr": "Télécharger le CV en français (PDF — cv-armel-bossoukpo-fr.pdf)",
+    "downloadAriaEn": "Télécharger le CV en anglais (PDF — cv-armel-bossoukpo-en.pdf)",
+    "unavailableFr": "CV bientôt disponible (FR)",
+    "unavailableEn": "CV bientôt disponible (EN)",
+    "unavailableAriaFr": "CV français bientôt disponible : le fichier PDF n’est pas encore publié.",
+    "unavailableAriaEn": "CV anglais bientôt disponible : le fichier PDF n’est pas encore publié.",
+    "unavailableExplanationAll": "CV bientôt disponible : les fichiers PDF (FR et EN) n’ont pas encore été ajoutés au site.",
+    "unavailableExplanationPartial": "Un des fichiers PDF du CV n’est pas encore publié ; le bouton correspondant reste désactivé."
+  },
+  "skills": {
+    "eyebrow": "Compétences techniques",
+    "title": "Développement, réseaux et plus"
+  },
+  "certifications": {
+    "eyebrow": "Certifications",
+    "title": "Mes compétences attestées",
+    "dateLabel": "Date",
+    "verifyCredly": "Vérifier sur Credly"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Contact",
+    "description": "Vous avez une opportunité, une collaboration ou un projet en tête ? Décrivez votre besoin en quelques lignes, je reviens vers vous.",
+    "info": {
+      "title": "Coordonnées",
+      "emailLabel": "E-mail",
+      "locationLabel": "Localisation",
+      "directEmailCta": "Écrire par e-mail",
+      "whatsappBenin": "WhatsApp Bénin",
+      "whatsappRussia": "WhatsApp Russie",
+      "copyEmail": "Copier"
+    },
+    "form": {
+      "title": "Envoyer un message",
+      "notConfiguredTitle": "Le formulaire n’est pas encore configuré",
+      "notConfiguredDescription": "Les paramètres EmailJS ne sont pas renseignés dans cet environnement. Vous pouvez me contacter directement par e-mail :",
+      "directEmailButton": "Envoyer un e-mail direct",
+      "privacyNote": "L’e-mail, le nom et le message servent uniquement à vous répondre.",
+      "privacyLink": "Lire la notice de confidentialité",
+      "submit": "Envoyer le message",
+      "sending": "Envoi en cours…",
+      "honeypotLabel": "Ne pas remplir ce champ",
+      "fields": {
+        "fullName": {
+          "label": "Nom complet",
+          "placeholder": "Votre nom et prénom"
+        },
+        "email": {
+          "label": "E-mail",
+          "placeholder": "nom@exemple.com"
+        },
+        "subject": {
+          "label": "Sujet",
+          "placeholder": "Choisir un sujet",
+          "options": {
+            "opportunity": "Opportunité professionnelle",
+            "project": "Projet web ou logiciel",
+            "collaboration": "Collaboration",
+            "other": "Autre"
+          }
+        },
+        "message": {
+          "label": "Message",
+          "placeholder": "Décrivez votre besoin en quelques lignes…",
+          "hint": "Entre 20 et 2000 caractères."
+        }
+      },
+      "errors": {
+        "fullNameRequired": "Veuillez renseigner votre nom complet.",
+        "fullNameMin": "Le nom complet doit contenir au moins 2 caractères.",
+        "fullNameMax": "Le nom complet ne peut pas dépasser 100 caractères.",
+        "emailRequired": "Veuillez renseigner votre adresse e-mail.",
+        "emailInvalid": "Veuillez saisir une adresse e-mail valide.",
+        "emailMax": "L’adresse e-mail ne peut pas dépasser 160 caractères.",
+        "subjectRequired": "Veuillez sélectionner un sujet.",
+        "messageRequired": "Veuillez saisir votre message.",
+        "messageMin": "Le message doit contenir au moins 20 caractères.",
+        "messageMax": "Le message ne peut pas dépasser 2000 caractères.",
+        "tooFast": "Merci de patienter un instant avant d’envoyer le formulaire.",
+        "rateLimit": "Un seul envoi est autorisé toutes les 30 secondes. Réessayez dans {{seconds}} s.",
+        "spamDetected": "Envoi bloqué par la vérification anti-spam.",
+        "sendFailedTitle": "Échec de l’envoi",
+        "sendFailedDescription": "Le message n’a pas pu être transmis. Utilisez l’adresse e-mail directe si le problème persiste."
+      },
+      "success": {
+        "title": "Message envoyé",
+        "description": "Votre message a bien été transmis. Merci pour votre prise de contact."
+      }
+    }
   },
   "navigation": {
     "home": "Accueil",
     "about": "À propos",
-    "skills": "Compétences",
     "projects": "Projets",
+    "skills": "Compétences",
+    "certifications": "Certifications",
+    "background": "Parcours",
+    "services": "Prestations",
     "experience": "Expérience",
     "education": "Formation",
-    "certifications": "Certifications",
     "research": "Recherche",
     "contact": "Contact"
   },
@@ -53,14 +168,14 @@
     "homeLink": "Accueil — Armel Bossoukpo"
   },
   "footer": {
-    "copyEmail": "Copier l’e-mail",
+    "socialsLabel": "Réseaux",
     "emailCopied": "Adresse e-mail copiée",
     "emailCopyError": {
       "title": "Copie impossible",
       "description": "Sélectionnez l’adresse e-mail pour la copier manuellement."
     },
-    "privacy": "Confidentialité",
-    "copyright": "© {{year}} {{name}}. Tous droits réservés."
+    "privacy": "Notice de confidentialité",
+    "copyright": "© 2026 Armel BOSSOUKPO. Tous droits réservés."
   },
   "notFound": {
     "title": "Page introuvable",

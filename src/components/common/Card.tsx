@@ -1,12 +1,14 @@
 import type { HTMLAttributes } from 'react';
 import { cn } from '@/lib/cn';
 
-export interface CardProps extends HTMLAttributes<HTMLDivElement> {
+export interface CardProps extends HTMLAttributes<HTMLElement> {
+  as?: 'div' | 'article' | 'section';
   padded?: boolean;
   elevated?: boolean;
 }
 
 export function Card({
+  as: Component = 'div',
   padded = true,
   elevated = false,
   className,
@@ -14,7 +16,7 @@ export function Card({
   ...props
 }: CardProps) {
   return (
-    <div
+    <Component
       className={cn(
         'rounded-md border border-border bg-surface',
         elevated ? 'shadow-elevated' : 'shadow-soft',
@@ -24,6 +26,6 @@ export function Card({
       {...props}
     >
       {children}
-    </div>
+    </Component>
   );
 }

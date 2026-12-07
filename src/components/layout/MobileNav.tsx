@@ -1,4 +1,4 @@
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import { AnimatePresence, m, useReducedMotion } from 'framer-motion';
 import { X } from 'lucide-react';
 import { useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -43,7 +43,7 @@ export function MobileNav({ open, onClose, activeId, showActive }: MobileNavProp
     <AnimatePresence>
       {open ? (
         <>
-          <motion.div
+          <m.div
             aria-hidden="true"
             onClick={onClose}
             className="fixed inset-0 z-40 bg-black/50 xl:hidden"
@@ -52,7 +52,7 @@ export function MobileNav({ open, onClose, activeId, showActive }: MobileNavProp
             exit={{ opacity: 0 }}
             transition={{ duration: reduceMotion ? 0 : 0.18 }}
           />
-          <motion.div
+          <m.div
             id="mobile-nav"
             ref={panelRef}
             role="dialog"
@@ -107,11 +107,11 @@ export function MobileNav({ open, onClose, activeId, showActive }: MobileNavProp
               </nav>
 
               <div className="flex flex-col gap-3 border-t border-border px-gutter py-4">
-                <ThemeToggle size="lg" className="w-full" />
                 <LanguageSwitcher size="lg" className="w-full" />
+                <ThemeToggle size="lg" className="w-full" />
               </div>
             </div>
-          </motion.div>
+          </m.div>
         </>
       ) : null}
     </AnimatePresence>

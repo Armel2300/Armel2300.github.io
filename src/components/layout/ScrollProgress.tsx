@@ -1,4 +1,4 @@
-import { motion, useReducedMotion, useScroll, useSpring } from 'framer-motion';
+import { m, useReducedMotion, useScroll, useSpring } from 'framer-motion';
 
 /**
  * Barre fine de progression du défilement.
@@ -17,7 +17,7 @@ export function ScrollProgress() {
   const scaleX = reduceMotion ? scrollYProgress : smoothed;
 
   return (
-    <motion.div
+    <m.div
       aria-hidden="true"
       className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-0.5 origin-left bg-accent"
       style={{ scaleX }}

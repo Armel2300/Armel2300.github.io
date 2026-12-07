@@ -1,12 +1,13 @@
 import { useCallback, useEffect, useSyncExternalStore } from 'react';
+import { siteConfig } from '@/config/site';
 
 export type ThemeMode = 'light' | 'dark' | 'system';
 export type ResolvedTheme = 'light' | 'dark';
 
 export const THEME_STORAGE_KEY = 'portfolio-theme';
 
-/** Thème sombre par défaut (identité visuelle du portfolio). */
-const DEFAULT_MODE: ThemeMode = 'dark';
+/** Thème clair par défaut (palette Lumière). */
+const DEFAULT_MODE: ThemeMode = 'light';
 const DARK_SCHEME_QUERY = '(prefers-color-scheme: dark)';
 
 function isThemeMode(value: string | null): value is ThemeMode {
@@ -74,12 +75,13 @@ export function useTheme() {
   const systemTheme = useSyncExternalStore<ResolvedTheme>(
     subscribeToSystemTheme,
     getSystemTheme,
-    () => 'dark',
+    () => 'light',
   );
 
   const resolvedTheme: ResolvedTheme = mode === 'system' ? systemTheme : mode;
 
   useEffect(() => {
+    document.documentElement.dataset.palette = siteConfig.palette;
     document.documentElement.dataset.theme = resolvedTheme;
     document.documentElement.style.colorScheme = resolvedTheme;
   }, [resolvedTheme]);

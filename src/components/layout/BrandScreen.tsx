@@ -1,4 +1,4 @@
-import { AnimatePresence, motion } from 'framer-motion';
+import { AnimatePresence, m } from 'framer-motion';
 import { useEffect, useState } from 'react';
 import { siteConfig } from '@/config/site';
 import { useLanguage } from '@/hooks/useLanguage';
@@ -51,7 +51,7 @@ export function BrandScreen() {
   return (
     <AnimatePresence>
       {visible ? (
-        <motion.div
+        <m.div
           aria-hidden="true"
           className="pointer-events-none fixed inset-0 z-[90] grid place-items-center bg-bg"
           initial={{ opacity: 1 }}
@@ -67,7 +67,7 @@ export function BrandScreen() {
               {siteConfig.role[language]}
             </p>
           </div>
-        </motion.div>
+        </m.div>
       ) : null}
     </AnimatePresence>
   );

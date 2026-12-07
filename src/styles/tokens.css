@@ -1,36 +1,37 @@
 /**
- * Design tokens — étape 3
+ * Design tokens — Phase 1
  *
  * Source unique des valeurs visuelles du portfolio.
- * - Thème sombre : défaut (`:root`), surchargé explicitement par `[data-theme='dark']`.
- * - Thème clair : conçu séparément, pas une inversion automatique.
- * - Aucune couleur brute ne doit être utilisée dans les composants.
+ * - Palette par défaut : « Lumière » (#F4F7FF, surfaces blanches, #0E1633, #2F5BFF).
+ * - 4 autres palettes disponibles via `data-palette` (`nuit`, `lagon`, `crepuscule`, `emeraude`).
+ * - Modes clair et sombre conçus séparément (jamais d'inversion automatique).
  */
 
 :root,
-[data-theme='dark'] {
-  color-scheme: dark;
+[data-theme='light'],
+[data-palette='lumiere'],
+[data-palette='lumiere'][data-theme='light'] {
+  color-scheme: light;
 
-  /* --- Couleurs : surfaces et texte --- */
-  --bg: #060b18;
-  --surface: #0b1224;
-  --surface-elevated: #101a33;
-  --border: rgb(255 255 255 / 0.08);
-  --border-strong: rgb(255 255 255 / 0.18);
-  --text: #e8ecf4;
-  --text-muted: #9aa6bd;
+  /* --- Palette Lumière (mode clair par défaut) --- */
+  --bg: #f4f7ff;
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+  --border: #dce3f5;
+  --border-strong: #b8c5e6;
+  --text: #0e1633;
+  --text-muted: #4b5775;
 
-  /* --- Accent unique : bleu électrique --- */
-  --accent: #3b82f6;
-  --accent-hover: #60a5fa;
-  /* Fond teinté sûr : le texte accent dessus reste ≥ 4.5:1. */
-  --accent-soft: #0b1730;
-  --accent-border: rgb(59 130 246 / 0.4);
-  --on-accent: #060b18;
+  /* --- Accent unique --- */
+  --accent: #2f5bff;
+  --accent-hover: #1e46e0;
+  --accent-soft: #ebf0ff;
+  --accent-border: #bdccff;
+  --on-accent: #ffffff;
 
-  /* --- Élévations douces (aucun halo lumineux) --- */
-  --elevation-1: 0 1px 2px rgb(0 0 0 / 0.4), 0 12px 32px rgb(0 0 0 / 0.22);
-  --elevation-2: 0 2px 6px rgb(0 0 0 / 0.45), 0 20px 48px rgb(0 0 0 / 0.3);
+  /* --- Élévations douces --- */
+  --elevation-1: 0 1px 2px rgb(14 22 51 / 0.06), 0 12px 32px rgb(14 22 51 / 0.07);
+  --elevation-2: 0 2px 6px rgb(14 22 51 / 0.08), 0 20px 48px rgb(14 22 51 / 0.12);
 
   /* --- Typographie --- */
   --font-family-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -70,7 +71,7 @@
   --space-gutter: clamp(1.25rem, 4vw, 2rem);
 
   /* --- Gabarit global --- */
-  --header-height: 4.25rem; /* 68 px, partagé par l'en-tête et le tiroir mobile */
+  --header-height: 4.25rem;
 
   /* --- Rayons --- */
   --r-sm: 8px;
@@ -85,25 +86,161 @@
   --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-/* --- Thème clair : palette pensée pour les surfaces blanches --- */
-[data-theme='light'] {
-  color-scheme: light;
+/* --- Palette Lumière (mode sombre dédié) --- */
+[data-theme='dark'],
+[data-palette='lumiere'][data-theme='dark'] {
+  color-scheme: dark;
 
-  --bg: #f6f7fb;
+  --bg: #070d1d;
+  --surface: #0e1633;
+  --surface-elevated: #142048;
+  --border: rgb(255 255 255 / 0.09);
+  --border-strong: rgb(255 255 255 / 0.2);
+  --text: #eef2ff;
+  --text-muted: #9da9c7;
+
+  --accent: #5b7eff;
+  --accent-hover: #7d98ff;
+  --accent-soft: #121e42;
+  --accent-border: rgb(91 126 255 / 0.42);
+  --on-accent: #070d1d;
+
+  --elevation-1: 0 1px 2px rgb(0 0 0 / 0.4), 0 12px 32px rgb(0 0 0 / 0.24);
+  --elevation-2: 0 2px 6px rgb(0 0 0 / 0.45), 0 20px 48px rgb(0 0 0 / 0.32);
+}
+
+/* --- Palette Nuit --- */
+[data-palette='nuit'],
+[data-palette='nuit'][data-theme='light'] {
+  color-scheme: light;
+  --bg: #f5f7fb;
   --surface: #ffffff;
   --surface-elevated: #ffffff;
   --border: #dde3ee;
   --border-strong: #b9c3d6;
   --text: #0b1224;
   --text-muted: #4e5a75;
-
   --accent: #2563eb;
   --accent-hover: #1d4ed8;
-  /* Fond teinté sûr : le texte accent dessus reste ≥ 4.5:1. */
   --accent-soft: #edf2fe;
   --accent-border: #bfd3f9;
   --on-accent: #ffffff;
+}
 
-  --elevation-1: 0 1px 2px rgb(11 18 36 / 0.06), 0 12px 32px rgb(11 18 36 / 0.08);
-  --elevation-2: 0 2px 6px rgb(11 18 36 / 0.08), 0 20px 48px rgb(11 18 36 / 0.12);
+[data-palette='nuit'][data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #060b18;
+  --surface: #0b1224;
+  --surface-elevated: #101a33;
+  --border: rgb(255 255 255 / 0.08);
+  --border-strong: rgb(255 255 255 / 0.18);
+  --text: #e8ecf4;
+  --text-muted: #9aa6bd;
+  --accent: #3b82f6;
+  --accent-hover: #60a5fa;
+  --accent-soft: #0b1730;
+  --accent-border: rgb(59 130 246 / 0.4);
+  --on-accent: #060b18;
+}
+
+/* --- Palette Lagon --- */
+[data-palette='lagon'],
+[data-palette='lagon'][data-theme='light'] {
+  color-scheme: light;
+  --bg: #f2fafb;
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+  --border: #d2e7ec;
+  --border-strong: #a8cdd6;
+  --text: #0b252c;
+  --text-muted: #3d5d66;
+  --accent: #0369a1;
+  --accent-hover: #075985;
+  --accent-soft: #e6f6fc;
+  --accent-border: #bae6fd;
+  --on-accent: #ffffff;
+}
+
+[data-palette='lagon'][data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #06181f;
+  --surface: #0b252e;
+  --surface-elevated: #113440;
+  --border: rgb(255 255 255 / 0.09);
+  --border-strong: rgb(255 255 255 / 0.2);
+  --text: #e6f4f7;
+  --text-muted: #93b4bd;
+  --accent: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --accent-soft: #0d2d3a;
+  --accent-border: rgb(56 189 248 / 0.4);
+  --on-accent: #06181f;
+}
+
+/* --- Palette Crépuscule --- */
+[data-palette='crepuscule'],
+[data-palette='crepuscule'][data-theme='light'] {
+  color-scheme: light;
+  --bg: #faf7f5;
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+  --border: #e8dfee;
+  --border-strong: #ccbde0;
+  --text: #23172b;
+  --text-muted: #5e4e69;
+  --accent: #7c3aed;
+  --accent-hover: #6d28d9;
+  --accent-soft: #f2ebfe;
+  --accent-border: #ddd6fe;
+  --on-accent: #ffffff;
+}
+
+[data-palette='crepuscule'][data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #140e1d;
+  --surface: #1e152b;
+  --surface-elevated: #281c3a;
+  --border: rgb(255 255 255 / 0.09);
+  --border-strong: rgb(255 255 255 / 0.2);
+  --text: #f4effa;
+  --text-muted: #b6a6c7;
+  --accent: #a78bfa;
+  --accent-hover: #c4b5fd;
+  --accent-soft: #271b3b;
+  --accent-border: rgb(167 139 250 / 0.4);
+  --on-accent: #140e1d;
+}
+
+/* --- Palette Émeraude --- */
+[data-palette='emeraude'],
+[data-palette='emeraude'][data-theme='light'] {
+  color-scheme: light;
+  --bg: #f2faf6;
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+  --border: #d2e8dc;
+  --border-strong: #a7d1bc;
+  --text: #0c2419;
+  --text-muted: #3e5d4e;
+  --accent: #047857;
+  --accent-hover: #065f46;
+  --accent-soft: #e6f7ef;
+  --accent-border: #a7f3d0;
+  --on-accent: #ffffff;
+}
+
+[data-palette='emeraude'][data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #071710;
+  --surface: #0d2419;
+  --surface-elevated: #133324;
+  --border: rgb(255 255 255 / 0.09);
+  --border-strong: rgb(255 255 255 / 0.2);
+  --text: #e7f6ee;
+  --text-muted: #94b5a4;
+  --accent: #34d399;
+  --accent-hover: #6ee7b7;
+  --accent-soft: #0f2e20;
+  --accent-border: rgb(52 211 153 / 0.4);
+  --on-accent: #071710;
 }

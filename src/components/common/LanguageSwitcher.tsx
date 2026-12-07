@@ -32,7 +32,7 @@ export function LanguageSwitcher({ className, size = 'sm' }: LanguageSwitcherPro
             key={code}
             type="button"
             aria-pressed={isActive}
-            aria-label={`${t(`language.${code}`)} (${code})`}
+            aria-label={`${code.toUpperCase()} — ${t(`language.${code}`)}`}
             onClick={() => {
               void setLanguage(code);
             }}

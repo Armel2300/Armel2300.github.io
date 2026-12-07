@@ -7,16 +7,17 @@ import type { SiteConfig } from '@/types/site';
 export const siteConfig: SiteConfig = {
   fullName: 'ARMEL BOSSOUKPO',
   shortName: 'Armel Bossoukpo',
+  palette: 'lumiere',
   role: {
-    fr: 'Étudiant en génie logiciel et réseaux',
-    en: 'Software & Network Engineering Student',
+    fr: 'Développeur full stack · Génie logiciel & réseaux · Fondateur de LN CURA',
+    en: 'Software Engineer · Full Stack Developer · Founder of LN CURA',
   },
   headline: {
     fr: 'Ingénierie logicielle, systèmes et architectures réseaux',
     en: 'Software Engineering, Systems & Network Architectures',
   },
   location: {
-    city: 'Cotonou',
+    city: 'Abomey-Calavi',
     country: {
       fr: 'Bénin',
       en: 'Benin',
@@ -31,36 +32,63 @@ export const siteConfig: SiteConfig = {
     },
   },
   educationContext: {
-    isCurrentStudent: true,
+    isCurrentStudent: false,
     field: {
       fr: 'Génie logiciel et réseaux',
       en: 'Software and Network Engineering',
     },
-    institution: '[À COMPLÉTER : Nom de l’établissement à Cotonou]',
-    city: 'Cotonou',
+    institution: 'Université LETI (ETU)',
+    city: 'Saint-Pétersbourg',
   },
   contact: {
     email: 'armelludese015@gmail.com',
-    phone: '[À COMPLÉTER : Numéro de téléphone]',
+    whatsappBenin: 'https://wa.me/2290162369579',
+    whatsappRussia: 'https://wa.me/79915976143',
   },
-  githubUsername: 'TON_USERNAME_GITHUB',
-  siteUrl: 'https://TON_USERNAME_GITHUB.github.io/',
+  githubUsername: 'Armel2300',
+  siteUrl: 'https://Armel2300.github.io/',
   basePath: '/',
   photoPath: '/images/[À COMPLÉTER : nom-fichier-photo.jpg]',
   cvPaths: {
-    fr: '/documents/[À COMPLÉTER : cv-armel-bossoukpo-fr.pdf]',
-    en: '/documents/[À COMPLÉTER : cv-armel-bossoukpo-en.pdf]',
+    fr: '/documents/cv-armel-bossoukpo-fr.pdf',
+    en: '/documents/cv-armel-bossoukpo-en.pdf',
   },
-  socials: [],
+  socials: [
+    {
+      id: 'github',
+      label: 'GitHub',
+      href: 'https://github.com/Armel2300',
+      enabled: true,
+    },
+    {
+      id: 'linkedin',
+      label: 'LinkedIn',
+      href: 'https://www.linkedin.com/in/armel-ludese-bossoukpo-646196454',
+      enabled: true,
+    },
+    {
+      id: 'whatsapp',
+      label: 'WhatsApp',
+      href: 'https://wa.me/2290162369579',
+      enabled: true,
+    },
+    {
+      id: 'email',
+      label: 'E-mail',
+      href: 'mailto:armelludese015@gmail.com',
+      enabled: true,
+    },
+  ],
   displayFlags: {
     showPhoto: false,
     showPhonePublicly: false,
-    showCvDownload: false,
+    // Détection automatique au build : les boutons restent désactivés tant que les PDF sont absents.
+    showCvDownload: true,
     availabilityBadge: {
-      enabled: false,
+      enabled: true,
       label: {
-        fr: '[À COMPLÉTER : Statut de disponibilité]',
-        en: '[TO FILL IN: Availability status]',
+        fr: 'Disponible pour de nouvelles opportunités',
+        en: 'Available for new opportunities',
       },
     },
   },

@@ -11,13 +11,16 @@
     "en": "English"
   },
   "hero": {
-    "title": "Software Engineering Student | Networks & Systems | Entrepreneurship Enthusiast",
-    "intro": "I am a Software Engineer and Networks with international professional experience and a strong interest in building reliable, secure and intelligent digital solutions.",
+    "firstName": "ARMEL",
+    "lastName": "BOSSOUKPO",
+    "title": "Software Engineer · Full Stack Developer · Founder of LN CURA",
+    "intro": "Software Engineer with international professional experience and a strong interest in designing reliable, secure and intelligent digital solutions.",
     "domainsLabel": "Domains",
     "domains": {
-      "software": "Software",
-      "networks": "Networks",
-      "systems": "Systems"
+      "javascript": "JavaScript",
+      "web": "Web Development",
+      "sql": "SQL",
+      "uiux": "UI/UX Design"
     },
     "actions": {
       "viewProjects": "View my projects",
@@ -25,18 +28,130 @@
       "cvSoon": "CV coming soon",
       "contact": "Contact me"
     },
-    "portraitAlt": "Portrait of Armel Bossoukpo",
-    "portraitPlaceholder": "[TO FILL IN: portrait]",
-    "portraitCaption": "Portrait"
+    "socialsLabel": "Direct links",
+    "floatingTags": {
+      "web": {
+        "title": "React · Node.js · Symfony",
+        "subtitle": "Web Applications"
+      },
+      "automation": {
+        "title": "n8n · Python",
+        "subtitle": "Automation"
+      },
+      "mobile": {
+        "title": "Flutter",
+        "subtitle": "Mobile"
+      }
+    },
+    "portraitAlt": "Portrait of Armel Bossoukpo, Full Stack Developer and Software Engineer",
+    "portraitPlaceholder": "AB",
+    "portraitCaption": "Abomey-Calavi, Benin"
+  },
+  "cv": {
+    "heading": "Curriculum vitae",
+    "groupLabel": "Download CV",
+    "downloadFr": "CV (FR)",
+    "downloadEn": "CV (EN)",
+    "downloadAriaFr": "Download French CV (PDF — cv-armel-bossoukpo-fr.pdf)",
+    "downloadAriaEn": "Download English CV (PDF — cv-armel-bossoukpo-en.pdf)",
+    "unavailableFr": "CV coming soon (FR)",
+    "unavailableEn": "CV coming soon (EN)",
+    "unavailableAriaFr": "French CV coming soon: the PDF file has not been published yet.",
+    "unavailableAriaEn": "English CV coming soon: the PDF file has not been published yet.",
+    "unavailableExplanationAll": "CV coming soon: the French and English PDF files have not been added yet.",
+    "unavailableExplanationPartial": "One of the expected CV PDF files is not published yet; its button remains disabled."
+  },
+  "skills": {
+    "eyebrow": "Technical skills",
+    "title": "Development, networks and beyond"
+  },
+  "certifications": {
+    "eyebrow": "Certifications",
+    "title": "Verified credentials",
+    "dateLabel": "Date",
+    "verifyCredly": "Verify on Credly"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Contact",
+    "description": "Have an opportunity, a collaboration or a project in mind? Describe your need in a few lines and I will get back to you.",
+    "info": {
+      "title": "Contact details",
+      "emailLabel": "Email",
+      "locationLabel": "Location",
+      "directEmailCta": "Send an email",
+      "whatsappBenin": "WhatsApp Benin",
+      "whatsappRussia": "WhatsApp Russia",
+      "copyEmail": "Copy"
+    },
+    "form": {
+      "title": "Send a message",
+      "notConfiguredTitle": "The contact form is not configured yet",
+      "notConfiguredDescription": "EmailJS settings are not configured in this environment. You can reach me directly by email:",
+      "directEmailButton": "Send direct email",
+      "privacyNote": "Your email, name and message are used solely to reply to you.",
+      "privacyLink": "Read the privacy policy",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "honeypotLabel": "Leave this field empty",
+      "fields": {
+        "fullName": {
+          "label": "Full name",
+          "placeholder": "Your full name"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "name@example.com"
+        },
+        "subject": {
+          "label": "Subject",
+          "placeholder": "Select a subject",
+          "options": {
+            "opportunity": "Professional opportunity",
+            "project": "Web or software project",
+            "collaboration": "Collaboration",
+            "other": "Other"
+          }
+        },
+        "message": {
+          "label": "Message",
+          "placeholder": "Describe your need in a few lines…",
+          "hint": "Between 20 and 2000 characters."
+        }
+      },
+      "errors": {
+        "fullNameRequired": "Please enter your full name.",
+        "fullNameMin": "Full name must be at least 2 characters.",
+        "fullNameMax": "Full name cannot exceed 100 characters.",
+        "emailRequired": "Please enter your email address.",
+        "emailInvalid": "Please enter a valid email address.",
+        "emailMax": "Email address cannot exceed 160 characters.",
+        "subjectRequired": "Please select a subject.",
+        "messageRequired": "Please enter a message.",
+        "messageMin": "Message must be at least 20 characters.",
+        "messageMax": "Message cannot exceed 2000 characters.",
+        "tooFast": "Please wait a moment before submitting the form.",
+        "rateLimit": "Only one submission is allowed every 30 seconds. Try again in {{seconds}}s.",
+        "spamDetected": "Submission blocked by anti-spam verification.",
+        "sendFailedTitle": "Delivery failed",
+        "sendFailedDescription": "Your message could not be sent. Please use the direct email link if the issue persists."
+      },
+      "success": {
+        "title": "Message sent",
+        "description": "Your message has been delivered. Thank you for reaching out."
+      }
+    }
   },
   "navigation": {
     "home": "Home",
     "about": "About",
-    "skills": "Skills",
     "projects": "Projects",
+    "skills": "Skills",
+    "certifications": "Certifications",
+    "background": "Background",
+    "services": "Services",
     "experience": "Experience",
     "education": "Education",
-    "certifications": "Certifications",
     "research": "Research",
     "contact": "Contact"
   },
@@ -53,14 +168,14 @@
     "homeLink": "Home — Armel Bossoukpo"
   },
   "footer": {
-    "copyEmail": "Copy email",
+    "socialsLabel": "Profiles",
     "emailCopied": "Email address copied",
     "emailCopyError": {
       "title": "Copy failed",
       "description": "Select the email address to copy it manually."
     },
-    "privacy": "Privacy",
-    "copyright": "© {{year}} {{name}}. All rights reserved."
+    "privacy": "Privacy notice",
+    "copyright": "© 2026 Armel BOSSOUKPO. All rights reserved."
   },
   "notFound": {
     "title": "Page not found",

@@ -8,10 +8,17 @@ export const seoConfig: SeoConfig = {
   },
   titleTemplate: `%s | ${siteConfig.shortName}`,
   defaultDescription: {
-    fr: `Portfolio de ${siteConfig.fullName}, étudiant en génie logiciel et réseaux à ${siteConfig.location.city} (${siteConfig.location.country.fr}), avec expérience professionnelle en ${siteConfig.experienceContext.country.fr}.`,
-    en: `Portfolio of ${siteConfig.fullName}, software and network engineering student in ${siteConfig.location.city} (${siteConfig.location.country.en}), with professional experience in ${siteConfig.experienceContext.country.en}.`,
+    fr: `Portfolio de ${siteConfig.fullName}, développeur logiciel et réseaux à ${siteConfig.location.city} (${siteConfig.location.country.fr}), avec expérience professionnelle en ${siteConfig.experienceContext.country.fr}.`,
+    en: `Portfolio of ${siteConfig.fullName}, software and network engineer in ${siteConfig.location.city} (${siteConfig.location.country.en}), with professional experience in ${siteConfig.experienceContext.country.en}.`,
   },
-  ogImagePath: '/og/[À COMPLÉTER : og-image.png]',
+  ogImages: {
+    fr: '/og/og-image-fr.png',
+    en: '/og/og-image-en.png',
+  },
+  ogImageDimensions: {
+    width: 1200,
+    height: 630,
+  },
   locales: {
     fr: 'fr_FR',
     en: 'en_US',
@@ -21,6 +28,7 @@ export const seoConfig: SeoConfig = {
       siteConfig.fullName,
       'génie logiciel',
       'réseaux',
+      'administration systèmes',
       'Cotonou',
       'Bénin',
       'portfolio ingénieur',
@@ -29,6 +37,7 @@ export const seoConfig: SeoConfig = {
       siteConfig.fullName,
       'software engineering',
       'network engineering',
+      'systems administration',
       'Cotonou',
       'Benin',
       'engineering portfolio',

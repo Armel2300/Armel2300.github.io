@@ -1,4 +1,4 @@
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import { AnimatePresence, m, useReducedMotion } from 'framer-motion';
 import { ArrowUp } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -39,7 +39,7 @@ export function BackToTop() {
   return (
     <AnimatePresence>
       {visible ? (
-        <motion.button
+        <m.button
           type="button"
           onClick={() => {
             scrollToTop();
@@ -52,7 +52,7 @@ export function BackToTop() {
           className="fixed right-4 bottom-4 z-40 grid h-11 w-11 place-items-center rounded-full border border-border bg-surface text-text shadow-soft transition-brand hover:border-accent hover:text-accent sm:right-6 sm:bottom-6"
         >
           <ArrowUp className="h-5 w-5" aria-hidden="true" />
-        </motion.button>
+        </m.button>
       ) : null}
     </AnimatePresence>
   );

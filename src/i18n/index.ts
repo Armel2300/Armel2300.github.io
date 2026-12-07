@@ -25,10 +25,23 @@ export function normalizeLanguage(value: string | null | undefined): Language | 
 }
 
 /**
- * Ordre de priorité : choix manuel persisté, puis langue du navigateur.
+ * Ordre de priorité : paramètre URL `?lang=`, choix manuel persisté, puis langue du navigateur.
  * Première visite : français si `navigator.language` commence par « fr », sinon anglais.
  */
 function detectInitialLanguage(): Language {
+  if (typeof window === 'undefined') {
+    return FALLBACK_LANGUAGE;
+  }
+
+  try {
+    const queryLang = normalizeLanguage(new URLSearchParams(window.location.search).get('lang'));
+    if (queryLang) {
+      return queryLang;
+    }
+  } catch {
+    // Paramètres d'URL indisponibles.
+  }
+
   let stored: string | null;
 
   try {
@@ -40,6 +53,10 @@ function detectInitialLanguage(): Language {
   const persisted = normalizeLanguage(stored);
   if (persisted) {
     return persisted;
+  }
+
+  if (typeof navigator === 'undefined') {
+    return FALLBACK_LANGUAGE;
   }
 
   return normalizeLanguage(navigator.language) ?? FALLBACK_LANGUAGE;
@@ -66,10 +83,12 @@ i18n
     console.error('Échec de l’initialisation i18n', error);
   });
 
-document.documentElement.lang = normalizeLanguage(i18n.language) ?? FALLBACK_LANGUAGE;
+if (typeof document !== 'undefined') {
+  document.documentElement.lang = normalizeLanguage(i18n.language) ?? FALLBACK_LANGUAGE;
 
-i18n.on('languageChanged', (language: string) => {
-  document.documentElement.lang = normalizeLanguage(language) ?? FALLBACK_LANGUAGE;
-});
+  i18n.on('languageChanged', (language: string) => {
+    document.documentElement.lang = normalizeLanguage(language) ?? FALLBACK_LANGUAGE;
+  });
+}
 
 export default i18n;

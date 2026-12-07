@@ -1,16 +1,14 @@
 import type { LocalizedText } from './site';
 
-export interface SeoRouteMeta {
-  title: LocalizedText;
-  description: LocalizedText;
-  path: string;
-}
-
 export interface SeoConfig {
   defaultTitle: LocalizedText;
   titleTemplate: string;
   defaultDescription: LocalizedText;
-  ogImagePath: string;
+  ogImages: LocalizedText;
+  ogImageDimensions: {
+    width: number;
+    height: number;
+  };
   locales: {
     fr: string;
     en: string;
